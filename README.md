@@ -19,7 +19,7 @@ WordPress 6.4+, PHP 7.4+, Node 18+.
 ## Install and run
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/gs-blocks.git
+git clone https://github.com/GeraudSESSOU/gs-blocks.git
 cd gs-blocks
 npm install
 npm run build      # production build into build/

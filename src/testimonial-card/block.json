@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "gs-blocks/testimonial-card",
+  "version": "0.1.0",
+  "title": "Testimonial Card",
+  "category": "widgets",
+  "icon": "format-quote",
+  "description": "A client testimonial with quote, author, role and optional photo.",
+  "keywords": ["testimonial", "quote", "review"],
+  "textdomain": "gs-blocks",
+  "attributes": {
+    "quote": { "type": "string", "source": "html", "selector": ".gs-testimonial__quote" },
+    "author": { "type": "string", "source": "html", "selector": ".gs-testimonial__author" },
+    "role": { "type": "string", "source": "html", "selector": ".gs-testimonial__role" },
+    "imageId": { "type": "number" },
+    "imageUrl": { "type": "string", "source": "attribute", "selector": ".gs-testimonial__photo", "attribute": "src" },
+    "imageAlt": { "type": "string", "source": "attribute", "selector": ".gs-testimonial__photo", "attribute": "alt", "default": "" }
+  },
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "color": { "background": true, "text": true },
+    "spacing": { "padding": true, "margin": true },
+    "typography": { "fontSize": true }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}
